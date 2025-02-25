@@ -20,4 +20,24 @@ Built in January–March 2025. I was the team lead and worked on the extruder de
 
 ![Market size](images/market.jpg)
 
-We also sketched a second idea for textile waste, which is not covered here.
+We also sketched a second idea for textile waste; its pitch deck is linked below.
+
+## Pitch decks
+- [UIHP pitch slides (PDF)](docs/eco-makers-uihp-pitch-slides.pdf): the team introduction slide with photos was removed.
+- [Textile waste idea pitch (PDF)](docs/eco-makers-textile-idea-pitch.pdf): the team and contact slides were removed.
+
+## Slides as images
+| Cover | Process photos | Competition |
+|---|---|---|
+| ![](images/pitch/cover.png) | ![](images/pitch/process-photos.jpg) | ![](images/pitch/competition.jpg) |
+
+| SDGs | Technical details | Outcome |
+|---|---|---|
+| ![](images/pitch/sdgs.jpg) | ![](images/pitch/technical-details.jpg) | ![](images/pitch/outcome.jpg) |
+
+![Market size](images/pitch/market-size.jpg)
+
+## Textile waste idea
+| Process | Comparison | Market |
+|---|---|---|
+| ![](images/textile-idea/process.jpg) | ![](images/textile-idea/comparison.jpg) | ![](images/textile-idea/market.jpg) |
