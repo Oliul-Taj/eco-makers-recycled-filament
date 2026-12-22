@@ -1,10 +1,15 @@
 # Eco Makers: Recycled 3D-Printing Filament
 
-Filament for 3D printers in Bangladesh is almost all imported, so it is expensive, often poor quality and sometimes not available at all. Eco Makers turns discarded PET bottles into printable filament: bottles are cleaned, cut into a continuous strip, and pulled through a heated nozzle on a small extruder we designed. Our team pitched it at the University Innovation Hub Program (UIHP) at RUET, cohort 4, and won 1st runner-up.
+![UIHP RUET IC-04 2025](https://img.shields.io/badge/UIHP%20RUET%20IC--04%202025-1st%20Runner--Up-0a66c2)
+![Domain](https://img.shields.io/badge/Focus-PET%20Recycling%20%26%203D%20Printing-2e7d32)
 
-Built in January–March 2025. I was the team lead and worked on the extruder design and the technical side of the pitch.
+Filament for 3D printers in Bangladesh is almost entirely imported, making it expensive, inconsistent in quality, and occasionally unavailable. Eco Makers converts discarded PET bottles into printable filament: bottles are cleaned, cut into a continuous ribbon, and pulled through a heated nozzle on a compact custom extruder. Our team pitched it at the University Innovation Hub Program (UIHP) at RUET, Cohort 4, winning 1st runner-up.
 
-<p><img src="images/logo.jpg" width="200"></p>
+Built in January–March 2025. I served as team lead and worked on the extruder design and technical pitch.
+
+<p align="center">
+  <img src="images/logo.jpg" width="200" alt="Eco Makers logo">
+</p>
 
 ## Process
 ![Process](images/process.jpg)
@@ -20,13 +25,11 @@ Built in January–March 2025. I was the team lead and worked on the extruder de
 
 ![Market size](images/market.jpg)
 
-We also sketched a second idea for textile waste; its pitch deck is linked below.
-
 ## Pitch decks
-- [UIHP pitch slides (PDF)](docs/eco-makers-uihp-pitch-slides.pdf): the team introduction slide with photos was removed.
-- [Textile waste idea pitch (PDF)](docs/eco-makers-textile-idea-pitch.pdf): the team and contact slides were removed.
+- [UIHP pitch slides (PDF)](docs/eco-makers-uihp-pitch-slides.pdf) *(team introduction slide with photos removed)*
+- [Textile waste idea pitch (PDF)](docs/eco-makers-textile-idea-pitch.pdf) *(team and contact slides removed)*
 
-## Slides as images
+## Pitch slide highlights
 | Cover | Process photos | Competition |
 |---|---|---|
 | ![](images/pitch/cover.png) | ![](images/pitch/process-photos.jpg) | ![](images/pitch/competition.jpg) |
@@ -41,3 +44,15 @@ We also sketched a second idea for textile waste; its pitch deck is linked below
 | Process | Comparison | Market |
 |---|---|---|
 | ![](images/textile-idea/process.jpg) | ![](images/textile-idea/comparison.jpg) | ![](images/textile-idea/market.jpg) |
+
+## Repository structure
+```text
+├── docs/
+│   ├── eco-makers-uihp-pitch-slides.pdf
+│   └── eco-makers-textile-idea-pitch.pdf
+├── images/
+│   ├── pitch/                   # Key UIHP pitch slides as images
+│   ├── textile-idea/            # Secondary textile-waste concept slides
+│   └── ...                      # Logo, extruder concept/prototype, process & pitch graphics
+└── README.md
+```
