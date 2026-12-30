@@ -11,6 +11,12 @@ Built in January–March 2025. I served as team lead and worked on the extruder 
   <img src="images/logo.jpg" width="200" alt="Eco Makers logo">
 </p>
 
+## Status and comparison
+
+- **Status:** Hardware concept and competition prototype (UIHP RUET IC-04 2025, 1st runner-up); not a live commercial service.
+- **Collaboration:** Collaboration is invited — open an issue or pull request, or reach out via my [GitHub profile](https://github.com/Oliul-Taj).
+- **Comparison:** Similar in goal to desktop PET-bottle recyclers (such as Recreator 3D) and hobbyist pellet extruders (such as Filastruder), Eco Makers targets discarded PET bottles in Bangladesh with a compact custom ribbon-pulling extruder designed to offset imported filament costs.
+
 ## Process
 ![Process](images/process.jpg)
 
